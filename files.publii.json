@@ -1,0 +1,192 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "1800c3e04d3d44db7fc209a0f8d121fe"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "fa238f48f9a2ab93b0c59a116e831bca"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "11bee19e86e8eda2cf9a60efd975666d"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "e9e5c3efbaa696d1490988cf5b30e23b"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "700105c316933a8202041b6415abb233"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/myr",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/myr/index.html",
+        "type": "file",
+        "md5": "a78f6afc8bf9609d7428df4daa15a100"
+    },
+    {
+        "path": "best-online-quran-teaching-websites",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/best-online-quran-teaching-websites/index.html",
+        "type": "file",
+        "md5": "1a07c1a649bb42c6926061e4e4730962"
+    },
+    {
+        "path": "best-online-quran-teaching-websites-to-master-quran-recitation-tajweed-and-memorization-from-home-with-expert-teachers",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/best-online-quran-teaching-websites-to-master-quran-recitation-tajweed-and-memorization-from-home-with-expert-teachers/index.html",
+        "type": "file",
+        "md5": "976bd01a5592711e62b5b44f12139b7f"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "546af86d943debb021395333b93df172"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "23d67093519003c8251bec719662a6a9"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "3a0ffe801c3ec4b1df9d6efcf8a11df7"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/images-19.jfif",
+        "type": "file",
+        "md5": "86e4cc9a9e83c51154608f2ed60453df"
+    },
+    {
+        "path": "online-quran-teacher-website-for-learning-quran-with-tajweed-recitation-and-hifz-programs-at-home-with-qualified-tutors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-teacher-website-for-learning-quran-with-tajweed-recitation-and-hifz-programs-at-home-with-qualified-tutors/index.html",
+        "type": "file",
+        "md5": "525b295e5bee2633314c083ebc597e25"
+    },
+    {
+        "path": "online-quran-teacher-website-for-personalized-quran-learning-tajweed-mastery-and-hifz-programs-with-professional-certified-tutors-for-all-ages",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-teacher-website-for-personalized-quran-learning-tajweed-mastery-and-hifz-programs-with-professional-certified-tutors-for-all-ages/index.html",
+        "type": "file",
+        "md5": "f856e94b833c9cffbc806102e0a6c633"
+    },
+    {
+        "path": "online-quran-teacher-website-your-trusted-path-to-mastering-quran-recitation-and-understanding",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/online-quran-teacher-website-your-trusted-path-to-mastering-quran-recitation-and-understanding/index.html",
+        "type": "file",
+        "md5": "269dae39b310ea4e0ee623d819562947"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "e2dfbfa5dcf8188ec92ce7158deb55de"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "6ca8db6282f4f1a32cbc87a7bd7680fe"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "66eadd68ece20e4c92878485063cf6d3"
+    }
+]
